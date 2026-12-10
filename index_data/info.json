@@ -1,0 +1,10 @@
+{
+  "n_photos": 320,
+  "n_faces": 404,
+  "n_photos_without_faces": 12,
+  "n_failed": 0,
+  "det_size": 1280,
+  "min_face_px": 20,
+  "source": "C:\\Users\\ayush\\Downloads\\archive (2)",
+  "built_at": "2026-12-10 17:57:49"
+}
