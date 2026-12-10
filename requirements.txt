@@ -1,0 +1,10 @@
+insightface>=0.7.3
+onnxruntime>=1.17        # for an NVIDIA GPU use: onnxruntime-gpu
+opencv-python-headless
+numpy
+Pillow
+streamlit>=1.40
+google-api-python-client
+google-auth
+scikit-image<2.2
+scikit-learn>=1.3
